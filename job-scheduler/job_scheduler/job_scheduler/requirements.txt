@@ -1,0 +1,5 @@
+Flask
+flask-pymongo
+celery
+redis
+bson

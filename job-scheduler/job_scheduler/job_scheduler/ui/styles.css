@@ -1,0 +1,9 @@
+body { font-family: Arial; background: #1e1e1e; color: #fff; }
+.container { max-width: 800px; margin: auto; padding: 20px; }
+input, button { padding: 5px 10px; margin: 5px; }
+.task { background: #2e2e2e; padding: 10px; margin: 10px 0; border-radius: 5px; cursor: pointer; }
+.status-pending { color: #f0ad4e; }
+.status-running { color: #5bc0de; }
+.status-completed { color: #5cb85c; }
+.status-failed { color: #d9534f; }
+.logs { margin-top: 5px; font-size: 0.9em; display: none; }
